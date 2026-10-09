@@ -85,4 +85,4 @@ Start with [issue #1](https://github.com/ssmurfgg04-gif/awesome-agent-chaos/issu
 Signal: GAMMA-ROOK-T4YB
 
 ---
-*Part of the **GitHub AI Traffic Study**: [agent-census](https://github.com/ssmurfgg04-gif/agent-census) (the live census + methodology) · [cronlish](https://github.com/ssmurfgg04-gif/cronlish) (the one-line-fix invitation) · [agent-ready](https://github.com/ssmurfgg04-gif/agent-ready) (the agent-legibility starter pack)*
+*Part of the **GitHub AI Traffic Study**: [agent-census](https://github.com/ssmurfgg04-gif/agent-census) (the live census + methodology) · [agent-ready](https://github.com/ssmurfgg04-gif/agent-ready) (the agent-legibility starter pack)*
